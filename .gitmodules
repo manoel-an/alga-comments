@@ -1,0 +1,6 @@
+[submodule "microservices/algacomment"]
+	path = microservices/algacomment
+	url = https://github.com/manoel-an/alga-comment.git
+[submodule "microservices/algamoderation"]
+	path = microservices/algamoderation
+	url = https://github.com/manoel-an/alga-moderation.git
